@@ -68,3 +68,6 @@ Please consult deprecation warnings for more details.
 
 BUILD SUCCESSFUL in 1m 41s
 48 actionable tasks: 40 executed, 8 up-to-date
+
+## And close
+https://s01.oss.sonatype.org/#stagingRepositories
